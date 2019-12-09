@@ -10,4 +10,9 @@ In this part of the wiki, we will give detailed steps involved in setting up CLI
 4. Following are usual ports used for potgresql - 5432, 5433, 5434. Use whichever is available at two places:
    - <Available POSTGRES PORT> in docker-compose.yml file of CLIx_Dashboard
    - <Available POSTGRES PORT> in [config.py](https://github.com/Pardhu448/clix_dashboard_backend/blob/master/config.py) file of clix_dashboard_backend
-5. Now update local machine/server ip address <Host IP Address> in docker-compose.yml file of CLIx_dashboard  
+5. Now update local machine/server ip address <Host IP Address> in docker-compose.yml file of CLIx_dashboard
+
+##### orchestrate constituent containers
+6. run 'docker-compose up -d' command in the CLIx_dashboard directory
+
+7. Open CLIx_dashboard website at port 3000  
