@@ -3,4 +3,4 @@ In this wiki, we give detailed documentation of different components and steps i
 
 We divide the entire document into following parts:
 - Different parts of CLIx_Dashboard
-- Setting up CLIx_Dashboard on server or local machine
+- Steps to Set up CLIx_Dashboard on server or local machine
