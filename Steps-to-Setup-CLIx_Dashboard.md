@@ -13,7 +13,7 @@ In this part of the wiki, we will give detailed steps involved in setting up CLI
 5. Now update local machine/server ip address <Host IP Address> in docker-compose.yml file of CLIx_dashboard
 
 ##### Setup clix_dashboard_backend 
-6. Follow the steps described [here]() to setup CLIx_dashboard backend
+6. Follow the steps described [here](https://github.com/Pardhu448/clix_dashboard_backend/wiki/Setup-clix_dashboard_backend) to setup CLIx_dashboard backend
  
 ##### orchestrate constituent containers
 7. run 'docker-compose up -d' command in the CLIx_dashboard directory
