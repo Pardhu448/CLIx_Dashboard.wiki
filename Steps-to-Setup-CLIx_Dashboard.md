@@ -2,15 +2,16 @@ In this part of the wiki, we will give detailed steps involved in setting up CLI
 
 ##### Get Source Code
 0. create a folder for CLIxDashboard - 'mkdir CLIxDashboard' and move into it
-1. 'git clone' following repos - [clix_dashboard_backend](https://github.com/Pardhu448/clix_dashboard_backend), [clix_dashboard_ui](https://github.com/Pardhu448/clix_dashboard_ui)
-2. Copy 'docker-compose' file from this repo into current folder
+1. 'git clone' following repos - [CLIxDashboard](https://github.com/Pardhu448/CLIxDashboard), [clix_dashboard_backend](https://github.com/Pardhu448/clix_dashboard_backend), [clix_dashboard_ui](https://github.com/Pardhu448/clix_dashboard_ui)
 
 ##### Update machine specific variables
-3. check which ports are available for postgres using this command - sudo lsof -i -P -n | grep LISTEN
-4. Following are usual ports used for potgresql - 5432, 5433, 5434. Use whichever is available at two places:
-   - <Available POSTGRES PORT> in docker-compose.yml file of CLIx_Dashboard
+2. check which ports are available for postgres using this command - sudo lsof -i -P -n | grep LISTEN
+3. Following are usual ports used for potgresql - 5432, 5433, 5434. Use whichever is available at two places:
+   - <Available POSTGRES PORT> in docker-compose.yml file of CLIxDashboard
    - <Available POSTGRES PORT> in [config.py](https://github.com/Pardhu448/clix_dashboard_backend/blob/master/config.py) file of clix_dashboard_backend
-5. Now update local machine/server ip address <Host IP Address> in docker-compose.yml file of CLIx_dashboard
+4. Now update local machine/server ip address <Host IP Address> in docker-compose.yml file of CLIxDashboard
+5. Update POSTGRES_DB, POSTGRES_USER, POSTGRES_PASSWORD in docker-compose.yml file of CLIxDashboard
+6. Get uid of user in host machine where the above mentioned folders are present. Then update 'DOCKER_UID' in with this uid in docker-compose.yml file of CLIxDashboard
 
 ##### Setup clix_dashboard_backend 
 6. Follow the steps described [here](https://github.com/Pardhu448/clix_dashboard_backend/wiki/Setup-clix_dashboard_backend) to setup CLIx_dashboard backend
